@@ -1,0 +1,44 @@
+{
+    "type": "module",
+    "name": "opnet-starter-template",
+    "version": "0.0.2",
+  "description": "OP_NET Smart Contract Template with a simple vesting contract and unit tests",
+  "main": "index.js",
+  "scripts": {},
+  "engines": {
+    "node": "=22"
+  },
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "bitcoin",
+    "smart",
+    "contract",
+    "runtime",
+    "opnet",
+    "OP_NET",
+    "wrapped bitcoin",
+    "wbtc"
+  ],
+  "dependencies": {
+    "@assemblyscript/loader": "^0.28.3",
+    "@btc-vision/as-bignum": "^0.0.5",
+    "@btc-vision/bitcoin": "^6.4.6",
+    "@btc-vision/btc-runtime": "^1.8.1",
+    "@btc-vision/opnet-transform": "^0.1.8",
+    "@btc-vision/transaction": "^1.5.4",
+    "@btc-vision/unit-test-framework": "^0.3.0",
+    "@eslint/js": "^9.10.0",
+    "dotenv": "^16.4.7",
+    "opnet": "^1.5.16",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.8.2",
+    "typescript-eslint": "^8.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.14",
+    "assemblyscript": "^0.28.3",
+    "prettier": "^3.6.2",
+    "tsx": "^4.20.3"
+  }
+}
